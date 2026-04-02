@@ -21,7 +21,7 @@
 <div align="center">
 
 ### Piyush Nimbalkar
-**Student Developer · Vishwakarma Institute of Technology, Mumbai**
+**Student Developer · Vidyalankar Institute of Technology, Mumbai**
 
 Built FairView as a full-stack ML audit platform — covering everything from model detection
 and bias analysis to automated mitigation and reporting.
