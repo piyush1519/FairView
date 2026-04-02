@@ -349,12 +349,22 @@ function MitigationStudio({ result, uploadId, auditConfig, addToast, studentMode
         ════════════════════════════════════════════════════════════════════ */}
         {tab === 'download' && (
           <>
-            {status === 'idle' && (
-              <button onClick={handleApply} disabled={!uploadId || autoCount === 0}
-                className="w-full py-3.5 rounded-xl font-bold text-white flex items-center justify-center gap-2 hover:opacity-90 transition-all disabled:opacity-35 disabled:cursor-not-allowed"
-                style={{background:'linear-gradient(135deg,#6d28d9,#0891b2)'}}>
-                <Wrench size={14}/> Apply {autoCount} Mitigations + Download ZIP
-              </button>
+           {status === 'idle' && (
+              <div className="relative group">
+                <button onClick={handleApply} disabled={true}
+                  className="w-full py-3.5 rounded-xl font-bold text-white flex items-center justify-center gap-2 transition-all opacity-40 cursor-not-allowed"
+                  style={{background:'linear-gradient(135deg,#6d28d9,#0891b2)'}}>
+                  <Wrench size={14}/> Apply {autoCount} Mitigations + Download ZIP
+                </button>
+                <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-64 hidden group-hover:block z-50">
+                  <div className="text-xs text-center text-slate-300 px-3 py-2 rounded-xl shadow-lg"
+                    style={{background:'rgba(15,15,25,.97)',border:'1px solid rgba(220,38,38,.35)'}}>
+                    ⚠️ Mitigation requires more server memory than the free hosting plan provides.
+                  </div>
+                  <div className="w-2 h-2 mx-auto rotate-45 -mt-1"
+                    style={{background:'rgba(15,15,25,.97)',borderRight:'1px solid rgba(220,38,38,.35)',borderBottom:'1px solid rgba(220,38,38,.35)'}}/>
+                </div>
+              </div>
             )}
 
             {status === 'working' && (
