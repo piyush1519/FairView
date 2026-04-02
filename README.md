@@ -1,8 +1,53 @@
-# FairView — ML Audit & Business Intelligence Platform
+# FairView — ML Model Audit & Mitigation Engine
 
-> Upload any trained model + dataset → auto-detect, business check, bias analysis, risk flags, mitigation plan.
+> Upload any trained model + dataset → auto-detect, bias analysis, risk flags, and mitigation plan.
 
 **Tech Stack:** FastAPI (Python) · Express.js (Node) · MongoDB · React + Vite · Tailwind CSS · Recharts
+
+---
+
+## 🌍 Live Demo
+
+| Service | URL |
+|---------|-----|
+| 🌐 App | https://fair-view-eosin.vercel.app |
+| ⚙️ Node API | https://fairview-server.onrender.com |
+| 🐍 Python API | https://fairview-python-api.onrender.com |
+
+---
+
+## 👨‍💻 Developer
+
+<div align="center">
+
+### Piyush Nimbalkar
+**Student Developer · Vishwakarma Institute of Technology, Mumbai**
+
+Built FairView as a full-stack ML audit platform — covering everything from model detection
+and bias analysis to automated mitigation and reporting.
+
+> 🎓 Building tools that make machine learning more transparent, fair, and production-ready.
+
+</div>
+
+---
+
+## 🩺 Health Checks
+
+Check if services are running:
+
+```bash
+# Node server health
+curl https://fairview-server.onrender.com/api/health
+
+# Python API health (via Node)
+curl https://fairview-server.onrender.com/api/python-health
+
+# Python API docs (also wakes it up if sleeping)
+open https://fairview-python-api.onrender.com/docs
+```
+
+> ⚠️ **Note:** Render's free tier sleeps after 15 minutes of inactivity. If the audit fails, open the Python API docs URL above, wait for it to load, then try again.
 
 ---
 
@@ -104,9 +149,9 @@ Use the provided test files:
 | File | Type | Use for |
 |------|------|---------|
 | `random_forest_churn_model.pkl` | Classification | Customer churn (with class imbalance) |
-| `customer_churn_dataset.csv`   | Dataset        | 1,020 rows, 9 cols, missing values, duplicates |
+| `customer_churn_dataset.csv` | Dataset | 1,020 rows, 9 cols, missing values, duplicates |
 | `gradient_boosting_house_model.pkl` | Regression | House price prediction |
-| `house_price_dataset.csv`      | Dataset        | 800 rows, 7 cols |
+| `house_price_dataset.csv` | Dataset | 800 rows, 7 cols |
 
 **Config for churn test:**
 - Target Column: `target`
@@ -142,14 +187,14 @@ Deletes a report.
 ## ✅ Audit Sections
 
 | Section | What It Checks |
-|---------|---------------|
+|---------|----------------|
 | Model Detection | Model class, family, type, complexity, interpretability, hyperparameters |
 | Data Quality | Missing values, duplicates, outliers (IQR), class imbalance, constant cols, high cardinality |
 | Performance | Accuracy/F1/AUC-ROC (classification) or R²/MAE/RMSE (regression) + 5-fold CV |
 | Feature Importances | Top 20 features, dominance % |
 | Bias & Fairness | Group disparity across sensitive attributes, prediction skew |
 | Risk & Compliance | Overfitting, explainability, regulatory (EU AI Act), CV stability |
-| Mitigation Plan | Prioritised, actionable fixes for every issue |
+| Mitigation Plan | Prioritized, actionable fixes for every issue |
 
 ---
 
@@ -158,3 +203,11 @@ Deletes a report.
 **Regression:** LinearRegression, Ridge, Lasso, ElasticNet, BayesianRidge, SVR, KNN, DecisionTree, RandomForest, GradientBoosting, XGBoost, MLPRegressor, AdaBoost, ExtraTrees
 
 **Classification:** LogisticRegression, LDA, QDA, GaussianNB, SVC, KNN, DecisionTree, RandomForest, GradientBoosting, XGBoost, MLPClassifier, AdaBoost, ExtraTrees, Perceptron, BernoulliNB
+
+---
+
+<div align="center">
+
+Made with ❤️ by **Piyush Nimbalkar** · VIT Mumbai
+
+</div>
