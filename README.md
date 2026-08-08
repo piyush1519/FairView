@@ -208,6 +208,13 @@ Deletes a report.
 
 <div align="center">
 
-Made with ❤️ by **Piyush Nimbalkar** · VIT Mumbai
+Made with ❤️ by 
+<table>
+  <tr>
+    <td align="center"><b>Piyush Nimbalkar</b></td>
+    <td align="center"><b>Siddharth Metkari</b></td>
+  </tr>
+</table>
+· VIT Mumbai
 
 </div>
